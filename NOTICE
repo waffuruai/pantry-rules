@@ -1,5 +1,5 @@
 pantry-rules
-Copyright (c) 2026 Waffuru AI Inc. MIT: see LICENSE.
+Copyright (c) 2026 Waffuru AI, Inc. MIT: see LICENSE.
 
 rules/any/secret/ is translated from betterleaks v1.10.0's rules
 (https://github.com/betterleaks/betterleaks, config/betterleaks.toml, vendored at

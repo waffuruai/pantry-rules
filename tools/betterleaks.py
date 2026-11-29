@@ -1,3 +1,4 @@
+# See COPYRIGHT in the repository root.
 """Translate betterleaks' rules into Pantry's YARA secret rules, with test cases betterleaks confirms.
 
     python3 -I tools/betterleaks.py            write rules/any/secret/ from vendor/betterleaks/betterleaks.toml

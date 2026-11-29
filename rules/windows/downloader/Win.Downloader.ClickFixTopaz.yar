@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 // A "ClickFix" chain seen 2026-11-04 at 94.26.41.150 and 94.26.41.196: a command the victim
 // pastes into the Run box opens topazlabs.com as a decoy and runs hidden
 // PowerShell that fetches an obfuscated second stage; that stage XORs a
