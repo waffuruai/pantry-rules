@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 // A Monero miner kit seen 2026-11-03: XMRig builds for Windows and Linux,
 // pool configs for c3pool and unMineable paid out to one Tron wallet, and

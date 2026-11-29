@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 // A "ClickFix" chain seen 2026-11-04 at 94.26.41.150 and 94.26.41.196: a command the victim
 // pastes into the Run box opens topazlabs.com as a decoy and runs hidden

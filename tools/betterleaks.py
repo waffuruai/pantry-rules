@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 """Translate betterleaks' rules into Pantry's YARA secret rules, with test cases betterleaks confirms.
 

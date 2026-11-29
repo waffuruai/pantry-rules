@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 // Waffuru's secret filters: what Pantry skips beyond betterleaks' own filters. They never
 // match; the scanner reads their meta, with the keys tools/betterleaks.py documents, plus
