@@ -1,4 +1,4 @@
-<!-- See COPYRIGHT in the repository root. -->
+<!-- SPDX-License-Identifier: MIT -->
 # pantry-rules
 
 YARA rules for [Pantry](https://github.com/waffuruai/pantry): malware rules Waffuru writes from samples we analyse, and secret rules translated from [betterleaks](https://github.com/betterleaks/betterleaks). Pantry doesn't fetch them yet: it uses [YARA Forge](https://github.com/YARAHQ/yara-forge)'s community rules, plus any `.yar` you add to its rules directory (`wpantry rules` prints it).

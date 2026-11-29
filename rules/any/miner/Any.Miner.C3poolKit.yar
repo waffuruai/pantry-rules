@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 // A Monero miner kit seen 2026-11-03: XMRig builds for Windows and Linux,
 // pool configs for c3pool and unMineable paid out to one Tron wallet, and
 // shell droppers that kill competing miners before starting their own.
