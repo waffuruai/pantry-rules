@@ -48,4 +48,6 @@ wpantry scan --path ~/Downloads --no-machine
 
 ## License
 
+See [COPYRIGHT](COPYRIGHT) and [file-level copyright notices](REUSE.toml).
+
 [MIT](LICENSE). The secret rules come from betterleaks (MIT): see [NOTICE](NOTICE).
