@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# Path-level copyright attribution. SPDX license tags stay with source files.
+version = 1
+
+[[annotations]]
+path = [
+    "COPYRIGHT",
+    "README.md",
+    "rules/any/miner/Any.Miner.C3poolKit.yar",
+    "rules/any/secret/Any.Secret.PantryFilter.yar",
+    "rules/windows/downloader/Win.Downloader.ClickFixTopaz.yar",
+    "tools/betterleaks.py",
+    "tools/test_betterleaks.py",
+]
+SPDX-FileCopyrightText = ["2026 Waffuru AI, Inc."]
